@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./tdp-sa
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./tdp-sa/artifacts:/app/artifacts
+    environment:
+      - PORT=5000
+
+  frontend:
+    build: ./tdp-sa-ui
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_DECISION_URL=http://localhost:5001/api/decision
+      - VITE_TELEMETRY_URL=http://localhost:5001/api/telemetry
+    depends_on:
+      - backend
