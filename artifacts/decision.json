@@ -1,0 +1,57 @@
+{
+  "decision": {
+    "call": "STAY OUT",
+    "confidence": 4.4,
+    "window": "Safe window",
+    "cost_of_error_seconds": 0.14
+  },
+  "context": {
+    "tire_life_pct": 50.2,
+    "temp_forecast": -0.09,
+    "pressure_forecast": -0.11,
+    "anomaly_flag": true
+  },
+  "forecasts": {
+    "lap_time_pred": -0.06,
+    "degradation": -0.0645,
+    "rival_delta": 0.444
+  },
+  "explain": [
+    {
+      "feature": "f5",
+      "importance": 29.0
+    },
+    {
+      "feature": "f3",
+      "importance": 26.0
+    },
+    {
+      "feature": "f1",
+      "importance": 18.0
+    },
+    {
+      "feature": "f6",
+      "importance": 14.0
+    },
+    {
+      "feature": "f8",
+      "importance": 13.0
+    },
+    {
+      "feature": "f0",
+      "importance": 12.0
+    },
+    {
+      "feature": "f2",
+      "importance": 11.0
+    },
+    {
+      "feature": "f7",
+      "importance": 11.0
+    },
+    {
+      "feature": "f4",
+      "importance": 7.0
+    }
+  ]
+}

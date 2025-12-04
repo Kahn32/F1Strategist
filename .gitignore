@@ -1,0 +1,53 @@
+# Markdown files (documentation)
+*.md
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Node modules (frontend)
+tdp-sa-ui/node_modules/
+tdp-sa-ui/.next/
+tdp-sa-ui/out/
+tdp-sa-ui/build/
+tdp-sa-ui/.DS_Store
+tdp-sa-ui/*.log
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Research papers
+Research_Papers/

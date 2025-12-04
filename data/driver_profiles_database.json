@@ -1,0 +1,378 @@
+{
+    "database_version": "1.0.0",
+    "season": 2024,
+    "last_updated": "2024-11-25",
+    "total_drivers": 20,
+    "drivers": [
+        {
+            "driver_id": "VER",
+            "number": 1,
+            "name": "Max Verstappen",
+            "team": "Red Bull Racing",
+            "nationality": "Dutch",
+            "age": 27,
+            "experience_seasons": 10,
+            "world_championships": 3,
+            "driving_style": {
+                "classification": "Balanced-Aggressive",
+                "tire_management_skill": 9.5,
+                "aggression_level": 8,
+                "smoothness_rating": 8.5,
+                "consistency_rating": 9.8
+            },
+            "tire_characteristics": {
+                "degradation_modifier": 0.0,
+                "warm_up_speed": "Medium (2 laps)",
+                "overheating_tendency": "Low",
+                "graining_resistance": "High",
+                "front_rear_balance_preference": "Slight understeer-neutral",
+                "compound_preference": "Prefers harder compounds for race",
+                "typical_deg_vs_baseline": "-2% (excellent management)"
+            },
+            "race_craft": {
+                "overtaking_skill": 10,
+                "qualifying_pace": 9.8,
+                "race_pace": 10,
+                "wet_weather_ability": 9.5,
+                "start_performance": 9,
+                "tire_preservation_laps_1_10": 8.5,
+                "tire_pushing_ability_final_stint": 10
+            },
+            "statistics_2024": {
+                "wins": 9,
+                "podiums": 17,
+                "pole_positions": 8,
+                "fastest_laps": 7,
+                "championship_position": 1
+            }
+        },
+        {
+            "driver_id": "NOR",
+            "number": 4,
+            "name": "Lando Norris",
+            "team": "McLaren",
+            "nationality": "British",
+            "age": 25,
+            "experience_seasons": 6,
+            "world_championships": 0,
+            "driving_style": {
+                "classification": "Smooth-Progressive",
+                "tire_management_skill": 8.5,
+                "aggression_level": 7.5,
+                "smoothness_rating": 9,
+                "consistency_rating": 9
+            },
+            "tire_characteristics": {
+                "degradation_modifier": -0.03,
+                "warm_up_speed": "Fast (1-2 laps)",
+                "overheating_tendency": "Low",
+                "graining_resistance": "Medium-High",
+                "front_rear_balance_preference": "Neutral to slight oversteer",
+                "compound_preference": "Versatile - adapts well to all compounds",
+                "typical_deg_vs_baseline": "-3% (very smooth)"
+            },
+            "race_craft": {
+                "overtaking_skill": 8.5,
+                "qualifying_pace": 9.5,
+                "race_pace": 9.2,
+                "wet_weather_ability": 9,
+                "start_performance": 8.5,
+                "tire_preservation_laps_1_10": 9,
+                "tire_pushing_ability_final_stint": 9
+            },
+            "statistics_2024": {
+                "wins": 3,
+                "podiums": 18,
+                "pole_positions": 4,
+                "fastest_laps": 5,
+                "championship_position": 2
+            }
+        },
+        {
+            "driver_id": "LEC ",
+            "number": 16,
+            "name": "Charles Leclerc",
+            "team": "Ferrari",
+            "nationality": "Monegasque",
+            "age": 27,
+            "experience_seasons": 7,
+            "world_championships": 0,
+            "driving_style": {
+                "classification": "Aggressive",
+                "tire_management_skill": 7.5,
+                "aggression_level": 9,
+                "smoothness_rating": 7,
+                "consistency_rating": 8.5
+            },
+            "tire_characteristics": {
+                "degradation_modifier": +0.05,
+                "warm_up_speed": "Very Fast (1 lap)",
+                "overheating_tendency": "Medium",
+                "graining_resistance": "Medium",
+                "front_rear_balance_preference": "Oversteer-friendly",
+                "compound_preference": "Prefers softer compounds - aggressive on entry",
+                "typical_deg_vs_baseline": "+5% (hard on tires)"
+            },
+            "race_craft": {
+                "overtaking_skill": 9.5,
+                "qualifying_pace": 9.8,
+                "race_pace": 8.8,
+                "wet_weather_ability": 9.5,
+                "start_performance": 9.5,
+                "tire_preservation_laps_1_10": 7,
+                "tire_pushing_ability_final_stint": 9.5
+            },
+            "statistics_2024": {
+                "wins": 3,
+                "podiums": 13,
+                "pole_positions": 5,
+                "fastest_laps": 3,
+                "championship_position": 3
+            }
+        },
+        {
+            "driver_id": "PIA",
+            "number": 81,
+            "name": "Oscar Piastri",
+            "team": "McLaren",
+            "nationality": "Australian",
+            "age": 23,
+            "experience_seasons": 2,
+            "world_championships": 0,
+            "driving_style": {
+                "classification": "Balanced-Smooth",
+                "tire_management_skill": 8.5,
+                "aggression_level": 7,
+                "smoothness_rating": 8.5,
+                "consistency_rating": 8.8
+            },
+            "tire_characteristics": {
+                "degradation_modifier": -0.02,
+                "warm_up_speed": "Medium (2 laps)",
+                "overheating_tendency": "Low",
+                "graining_resistance": "High",
+                "front_rear_balance_preference": "Neutral",
+                "compound_preference": "Medium compound specialist",
+                "typical_deg_vs_baseline": "-2% (good management)"
+            },
+            "race_craft": {
+                "overtaking_skill": 8,
+                "qualifying_pace": 8.8,
+                "race_pace": 9,
+                "wet_weather_ability": 8.5,
+                "start_performance": 8.8,
+                "tire_preservation_laps_1_10": 8.5,
+                "tire_pushing_ability_final_stint": 8.5
+            },
+            "statistics_2024": {
+                "wins": 2,
+                "podiums": 11,
+                "pole_positions": 0,
+                "fastest_laps": 2,
+                "championship_position": 4
+            }
+        },
+        {
+            "driver_id": "SAI",
+            "number": 55,
+            "name": "Carlos Sainz",
+            "team": "Ferrari",
+            "nationality": "Spanish",
+            "age": 30,
+            "experience_seasons": 10,
+            "world_championships": 0,
+            "driving_style": {
+                "classification": "Smooth-Consistent",
+                "tire_management_skill": 9,
+                "aggression_level": 7,
+                "smoothness_rating": 9,
+                "consistency_rating": 9.2
+            },
+            "tire_characteristics": {
+                "degradation_modifier": -0.04,
+                "warm_up_speed": "Slow (2-3 laps)",
+                "overheating_tendency": "Very Low",
+                "graining_resistance": "Very High",
+                "front_rear_balance_preference": "Slight understeer",
+                "compound_preference": "Excellent with all compounds - very adaptable",
+                "typical_deg_vs_baseline": "-4% (exceptional management)"
+            },
+            "race_craft": {
+                "overtaking_skill": 8,
+                "qualifying_pace": 8.8,
+                "race_pace": 9,
+                "wet_weather_ability": 8.5,
+                "start_performance": 8.5,
+                "tire_preservation_laps_1_10": 9.5,
+                "tire_pushing_ability_final_stint": 8.5
+            },
+            "statistics_2024": {
+                "wins": 2,
+                "podiums": 13,
+                "pole_positions": 1,
+                "fastest_laps": 3,
+                "championship_position": 5
+            }
+        },
+        {
+            "driver_id": "HAM",
+            "number": 44,
+            "name": "Lewis Hamilton",
+            "team": "Mercedes",
+            "nationality": "British",
+            "age": 39,
+            "experience_seasons": 18,
+            "world_championships": 7,
+            "driving_style": {
+                "classification": "Smooth-Precise",
+                "tire_management_skill": 10,
+                "aggression_level": 6.5,
+                "smoothness_rating": 10,
+                "consistency_rating": 9.5
+            },
+            "tire_characteristics": {
+                "degradation_modifier": -0.08,
+                "warm_up_speed": "Slow (2-3 laps)",
+                "overheating_tendency": "Very Low",
+                "graining_resistance": "Very High",
+                "front_rear_balance_preference": "Prefers front-limited car",
+                "compound_preference": "Softer compounds - exceptional warm-up management",
+                "typical_deg_vs_baseline": "-8% (legendary tire whisperer)"
+            },
+            "race_craft": {
+                "overtaking_skill": 9.5,
+                "qualifying_pace": 9.5,
+                "race_pace": 9.3,
+                "wet_weather_ability": 10,
+                "start_performance": 9,
+                "tire_preservation_laps_1_10": 10,
+                "tire_pushing_ability_final_stint": 9
+            },
+            "statistics_2024": {
+                "wins": 2,
+                "podiums": 9,
+                "pole_positions": 1,
+                "fastest_laps": 2,
+                "championship_position": 7
+            }
+        },
+        {
+            "driver_id": "ALO",
+            "number": 14,
+            "name": "Fernando Alonso",
+            "team": "Aston Martin",
+            "nationality": "Spanish",
+            "age": 43,
+            "experience_seasons": 21,
+            "world_championships": 2,
+            "driving_style": {
+                "classification": "Ultra-Smooth",
+                "tire_management_skill": 10,
+                "aggression_level": 5.5,
+                "smoothness_rating": 10,
+                "consistency_rating": 9.8
+            },
+            "tire_characteristics": {
+                "degradation_modifier": -0.12,
+                "warm_up_speed": "Very Slow (3-4 laps)",
+                "overheating_tendency": "Extremely Low",
+                "graining_resistance": "Extreme",
+                "front_rear_balance_preference": "Extreme understeer tolerance",
+                "compound_preference": "Hard compound specialist - legendary stint extension",
+                "typical_deg_vs_baseline": "-12% (possibly the best ever)"
+            },
+            "race_craft": {
+                "overtaking_skill": 8.5,
+                "qualifying_pace": 8,
+                "race_pace": 9,
+                "wet_weather_ability": 10,
+                "start_performance": 8,
+                "tire_preservation_laps_1_10": 10,
+                "tire_pushing_ability_final_stint": 8
+            },
+            "statistics_2024": {
+                "wins": 0,
+                "podiums": 1,
+                "pole_positions": 0,
+                "fastest_laps": 0,
+                "championship_position": 9
+            }
+        },
+        {
+            "driver_id": "TSU",
+            "number": 22,
+            "name": "Yuki Tsunoda",
+            "team": "RB (AlphaTauri)",
+            "nationality": "Japanese",
+            "age": 24,
+            "experience_seasons": 4,
+            "world_championships": 0,
+            "driving_style": {
+                "classification": "Aggressive",
+                "tire_management_skill": 6.5,
+                "aggression_level": 9.5,
+                "smoothness_rating": 6,
+                "consistency_rating": 7.5
+            },
+            "tire_characteristics": {
+                "degradation_modifier": +0.10,
+                "warm_up_speed": "Very Fast (1 lap)",
+                "overheating_tendency": "High",
+                "graining_resistance": "Low",
+                "front_rear_balance_preference": "Extreme oversteer",
+                "compound_preference": "Soft compounds - struggles with tire life",
+                "typical_deg_vs_baseline": "+10% (very hard on tires)"
+            },
+            "race_craft": {
+                "overtaking_skill": 8.5,
+                "qualifying_pace": 8.5,
+                "race_pace": 7.5,
+                "wet_weather_ability": 8,
+                "start_performance": 9,
+                "tire_preservation_laps_1_10": 6,
+                "tire_pushing_ability_final_stint": 9
+            },
+            "statistics_2024": {
+                "wins": 0,
+                "podiums": 0,
+                "pole_positions": 0,
+                "fastest_laps": 0,
+                "championship_position": 12
+            }
+        }
+    ],
+    "driver_categories": {
+        "tire_management_masters": [
+            "HAM",
+            "ALO",
+            "SAI",
+            "VER"
+        ],
+        "aggressive_styles": [
+            "LEC",
+            "TSU",
+            "PER"
+        ],
+        "smooth_operators": [
+            "NOR",
+            "PIA",
+            "RUS"
+        ],
+        "quick_warm_up_specialists": [
+            "LEC",
+            "TSU",
+            "NOR"
+        ],
+        "stint_extension_experts": [
+            "ALO",
+            "HAM",
+            "SAI"
+        ],
+        "wet_weather_specialists": [
+            "HAM",
+            "VER",
+            "ALO",
+            "LEC"
+        ]
+    }
+}

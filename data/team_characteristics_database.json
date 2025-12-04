@@ -1,0 +1,294 @@
+{
+    "database_version": "1.0.0",
+    "season": 2024,
+    "last_updated": "2024-11-25",
+    "total_teams": 10,
+    "teams": [
+        {
+            "team_id": "RBR",
+            "team_name": "Red Bull Racing",
+            "constructor": "Red Bull",
+            "power_unit": "Honda RBPT",
+            "team_principal": "Christian Horner",
+            "technical_director": "Pierre Waché",
+            "base_location": "Milton Keynes, UK",
+            "car_philosophy": {
+                "aerodynamic_concept": "High rear downforce, efficient floor",
+                "weight_distribution": "Rear-biased (45:55)",
+                "suspension_philosophy": "Stiff - high-speed stability",
+                "cooling_efficiency": "Excellent",
+                "drag_level": "Low"
+            },
+            "tire_characteristics": {
+                "tire_philosophy": "Balanced - works well with all compounds",
+                "thermal_management": "Exceptional - wide operating window",
+                "degradation_modifier": -0.10,
+                "warm_up_tendency": "Medium",
+                "front_rear_balance": "Neutral",
+                "preferred_tire_pressure": {
+                    "front_psi": "22.0-22.5",
+                    "rear_psi": "21.5-22.0"
+                },
+                "typical_life_vs_baseline": "+10% (best in class)"
+            },
+            "setup_characteristics": {
+                "ride_height_preference": "Low (mechanical grip priority)",
+                "downforce_level": "Adaptive - track-dependent",
+                "brake_balance_preference": "55% front",
+                "diff_settings": "Aggressive on-power"
+            },
+            "performance_2024": {
+                "championship_position": 1,
+                "points": 589,
+                "wins": 9,
+                "podiums": 31,
+                "poles": 8
+            },
+            "strengths": [
+                "Best tire management in wet and dry",
+                "Adapts to all track types",
+                "Consistent across compound range",
+                "Excellent race pace"
+            ],
+            "weaknesses": [
+                "Occasional quali pace deficit to McLaren",
+                "Floor bouncing on bumpy circuits"
+            ]
+        },
+        {
+            "team_id": "MCL",
+            "team_name": "McLaren",
+            "constructor": "McLaren",
+            "power_unit": "Mercedes",
+            "team_principal": "Andrea Stella",
+            "technical_director": "Peter Prodromou",
+            "base_location": "Woking, UK",
+            "car_philosophy": {
+                "aerodynamic_concept": "Low-drag, efficient downforce",
+                "weight_distribution": "Balanced (48:52)",
+                "suspension_philosophy": "Medium - adaptable to tracks",
+                "cooling_efficiency": "Very Good",
+                "drag_level": "Very Low"
+            },
+            "tire_characteristics": {
+                "tire_philosophy": "Front-limited - gentle on fronts",
+                "thermal_management": "Very Good - improved 2024",
+                "degradation_modifier": -0.05,
+                "warm_up_tendency": "Fast",
+                "front_rear_balance": "Front-saving",
+                " preferred_tire_pressure": {
+                    "front_psi": "21.8-22.2",
+                    "rear_psi": "21.8-22.3"
+                },
+                "typical_life_vs_baseline": "+5% (very good)"
+            },
+            "setup_characteristics": {
+                "ride_height_preference": "Medium-Low",
+                "downforce_level": "Medium-High",
+                "brake_balance_preference": "53% front",
+                "diff_settings": "Conservative on-power"
+            },
+            "performance_2024": {
+                "championship_position": 2,
+                "points": 566,
+                "wins": 5,
+                "podiums": 29,
+                "poles": 4
+            },
+            "strengths": [
+                "Exceptional qualifying pace",
+                "Low tire deg on high-speed circuits",
+                "Strong in medium-speed corners",
+                "Versatile across compounds"
+            ],
+            "weaknesses": [
+                "Slightly weaker on low-speed circuits",
+                "Rear tire deg in hot conditions"
+            ]
+        },
+        {
+            "team_id": "FER",
+            "team_name": "Ferrari",
+            "constructor": "Ferrari",
+            "power_unit": "Ferrari",
+            "team_principal": "Frédéric Vasseur",
+            "technical_director": "Enrico Cardile",
+            "base_location": "Maranello, Italy",
+            "car_philosophy": {
+                "aerodynamic_concept": "High downforce, drag penalty",
+                "weight_distribution": "Front-biased (52:48)",
+                "suspension_philosophy": "Soft - mechanical grip focus",
+                "cooling_efficiency": "Good",
+                "drag_level": "Medium-High"
+            },
+            "tire_characteristics": {
+                "tire_philosophy": "Rear-limited - hard on rears",
+                "thermal_management": "Poor - narrow operating window",
+                "degradation_modifier": +0.02,
+                "warm_up_tendency": "Very Fast",
+                "front_rear_balance": "Rear-limited",
+                "preferred_tire_pressure": {
+                    "front_psi": "22.2-22.7",
+                    "rear_psi": "22.0-22.5"
+                },
+                "typical_life_vs_baseline": "-2% (struggles with deg)"
+            },
+            "setup_characteristics": {
+                "ride_height_preference": "Medium",
+                "downforce_level": "High",
+                "brake_balance_preference": "56% front",
+                "diff_settings": "Very aggressive on-power"
+            },
+            "performance_2024": {
+                "championship_position": 3,
+                "points": 537,
+                "wins": 5,
+                "podiums": 26,
+                "poles": 6
+            },
+            "strengths": [
+                "Very strong on soft compounds",
+                "Excellent single-lap pace",
+                "Strong in slow-speed corners",
+                "Quick to bring tires to temp"
+            ],
+            "weaknesses": [
+                "High rear tire degradation",
+                "Struggles on hard compound",
+                "Inconsistent race pace",
+                "Overheating in traffic"
+            ]
+        },
+        {
+            "team_id": "MER",
+            "team_name": "Mercedes",
+            "constructor": "Mercedes",
+            "power_unit": "Mercedes",
+            "team_principal": "Toto Wolff",
+            "technical_director": "James Allison",
+            "base_location": "Brackley, UK",
+            "car_philosophy": {
+                "aerodynamic_concept": "Zero-pod concept (evolved)",
+                "weight_distribution": "Balanced (49:51)",
+                "suspension_philosophy": "Very stiff - aero platform stability",
+                "cooling_efficiency": "Excellent",
+                "drag_level": "Low"
+            },
+            "tire_characteristics": {
+                "tire_philosophy": "Temperature-sensitive - narrow window",
+                "thermal_management": "Difficult - struggles with warm-up",
+                "degradation_modifier": -0.08,
+                "warm_up_tendency": "Very Slow",
+                "front_rear_balance": "Front-limited (Hamilton preference)",
+                "preferred_tire_pressure": {
+                    "front_psi": "21.5-22.0",
+                    "rear_psi": "21.3-21.8"
+                },
+                "typical_life_vs_baseline": "+8% (excellent once in window)"
+            },
+            "setup_characteristics": {
+                "ride_height_preference": "Very Low (porpoising fixed 2024)",
+                "downforce_level": "High",
+                "brake_balance_preference": "54% front",
+                "diff_settings": "Progressive"
+            },
+            "performance_2024": {
+                "championship_position": 4,
+                "points": 468,
+                "wins": 3,
+                "podiums": 14,
+                "poles": 1
+            },
+            "strengths": [
+                "Exceptional tire life once in window",
+                "Strong on softer compounds (improved 2024)",
+                "Good on smooth circuits",
+                "Race-winning pace in right conditions"
+            ],
+            "weaknesses": [
+                "Slow tire warm-up",
+                "Struggles in quali vs. race",
+                "Inconsistent across track types",
+                "Difficulty with harder compounds in cold"
+            ]
+        },
+        {
+            "team_id": "AMR",
+            "team_name": "Aston Martin",
+            "constructor": "Aston Martin",
+            "power_unit": "Mercedes",
+            "team_principal": "Mike Krack",
+            "technical_director": "Dan Fallows",
+            "base_location": "Silverstone, UK",
+            "car_philosophy": {
+                "aerodynamic_concept": "Red Bull-inspired (2023), struggled 2024",
+                "weight_distribution": "Rear-biased (46:54)",
+                "suspension_philosophy": "Medium",
+                "cooling_efficiency": "Good",
+                "drag_level": "Medium"
+            },
+            "tire_characteristics": {
+                "tire_philosophy": "Rear-limited - deg issues 2024",
+                "thermal_management": "Average",
+                "degradation_modifier": +0.05,
+                "warm_up_tendency": "Medium",
+                "front_rear_balance": "Rear-limited",
+                "preferred_tire_pressure": {
+                    "front_psi": "22.0-22.5",
+                    "rear_psi": "21.8-22.3"
+                },
+                "typical_life_vs_baseline": "-5% (poor 2024)"
+            },
+            "performance_2024": {
+                "championship_position": 5,
+                "points": 94,
+                "wins": 0,
+                "podiums": 1,
+                "poles": 0
+            },
+            "strengths": [
+                "Alonso tire management compensates",
+                "Decent on medium-speed tracks"
+            ],
+            "weaknesses": [
+                "High deg on all compounds",
+                "Struggles with balance",
+                "Poor rear tire management"
+            ]
+        }
+    ],
+    "team_comparison_tire_management": {
+        "best_to_worst_tire_life": [
+            "Red Bull (+10%)",
+            "Mercedes (+8% when in window)",
+            "McLaren (+5%)",
+            "Ferrari (-2%)",
+            "Aston Martin (-5%)"
+        ],
+        "fastest_tire_warm_up": [
+            "Ferrari (1 lap)",
+            "McLaren (1-2 laps)",
+            "Red Bull (2 laps)",
+            "Aston Martin (2 laps)",
+            "Mercedes (3-4 laps)"
+        ],
+        "best_with_soft_compounds": [
+            "Ferrari",
+            "McLaren",
+            "Mercedes"
+        ],
+        "best_with_hard_compounds": [
+            "Red Bull",
+            "McLaren",
+            "Williams"
+        ],
+        "best_in_heatrace_conditions": [
+            "Red Bull",
+            "McLaren"
+        ],
+        "best_in_cold_conditions": [
+            "Red Bull",
+            "Ferrari"
+        ]
+    }
+}

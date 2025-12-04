@@ -1,0 +1,318 @@
+{
+    "database_version": "1.0.0",
+    "season": 2024,
+    "last_updated": "2024-11-25",
+    "manufacturer": "Pirelli",
+    "compound_range": "C1-C5 (C0 removed for 2024)",
+    "compounds": [
+        {
+            "compound_id": "C1",
+            "name": "C1 - Hardest",
+            "color_coding": "White (Hard)",
+            "band_color": "White",
+            "optimal_temperature_range_c": {
+                "minimum": 105,
+                "optimal_low": 110,
+                "optimal_high": 115,
+                "maximum": 120
+            },
+            "working_range_c": {
+                "front_tire": "105-120",
+                "rear_tire": "110-125"
+            },
+            "expected_life_laps": {
+                "low_deg_track": "50-60",
+                "medium_deg_track": "40-50",
+                "high_deg_track": "30-40",
+                "extreme_deg_track": "25-30"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "3-4",
+                "out_lap_performance": "Poor",
+                "graining_risk_cold": "High"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": 6.5,
+                "grip_consistency": 9.5,
+                "thermal_degradation_resistance": 9.5,
+                "mechanical_degradation_resistance": 9,
+                "overheating_resistance": 10
+            },
+            "recommended_tracks": [
+                "Bahrain",
+                "Suzuka",
+                "Qatar",
+                "Zandvoort (2024)"
+            ],
+            "fuel_effect_kg_per_lap": 0.018,
+            "delta_to_softest_s": "+1.5 to +2.0 per lap"
+        },
+        {
+            "compound_id": "C2",
+            "name": "C2 - Hard/Medium",
+            "color_coding": "White (Hard) or Yellow (Medium)",
+            "optimal_temperature_range_c": {
+                "minimum": 100,
+                "optimal_low": 105,
+                "optimal_high": 110,
+                "maximum": 115
+            },
+            "working_range_c": {
+                "front_tire": "100-115",
+                "rear_tire": "105-120"
+            },
+            "expected_life_laps": {
+                "low_deg_track": "45-55",
+                "medium_deg_track": "35-45",
+                "high_deg_track": "28-35",
+                "extreme_deg_track": "22-28"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "2-3",
+                "out_lap_performance": "Fair",
+                "graining_risk_cold": "Medium"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": 7,
+                "grip_consistency": 9,
+                "thermal_degradation_resistance": 9,
+                "mechanical_degradation_resistance": 8.5,
+                "overheating_resistance": 9
+            },
+            "recommended_tracks": [
+                "Jeddah",
+                "Austin",
+                "Qatar",
+                "Bahrain"
+            ],
+            "fuel_effect_kg_per_lap": 0.020,
+            "delta_to_softest_s": "+1.0 to +1.5 per lap"
+        },
+        {
+            "compound_id": "C3",
+            "name": "C3 - Medium/Hard Crossover",
+            "color_coding": "Yellow (Medium) or White (Hard)",
+            "optimal_temperature_range_c": {
+                "minimum": 95,
+                "optimal_low": 100,
+                "optimal_high": 105,
+                "maximum": 110
+            },
+            "working_range_c": {
+                "front_tire": "95-110",
+                "rear_tire": "100-115"
+            },
+            "expected_life_laps": {
+                "low_deg_track": "40-50",
+                "medium_deg_track": "30-40",
+                "high_deg_track": "24-30",
+                "extreme_deg_track": "18-24"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "2-3",
+                "out_lap_performance": "Good",
+                "graining_risk_cold": "Medium"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": 7.5,
+                "grip_consistency": 8.5,
+                "thermal_degradation_resistance": 8,
+                "mechanical_degradation_resistance": 8,
+                "overheating_resistance": 7.5
+            },
+            "recommended_tracks": [
+                "Monaco",
+                "Australia",
+                "Abu Dhabi",
+                "Italy (Monza)",
+                "Singapore",
+                "Las Vegas"
+            ],
+            "fuel_effect_kg_per_lap": 0.022,
+            "delta_to_softest_s": "+0.6 to +1.0 p er lap"
+        },
+        {
+            "compound_id": "C4",
+            "name": "C4 - Soft/Medium Crossover",
+            "color_coding": "Red (Soft) or Yellow (Medium)",
+            "optimal_temperature_range_c": {
+                "minimum": 90,
+                "optimal_low": 95,
+                "optimal_high": 100,
+                "maximum": 105
+            },
+            "working_range_c": {
+                "front_tire": "90-105",
+                "rear_tire": "95-110"
+            },
+            "expected_life_laps": {
+                "low_deg_track": "35-45",
+                "medium_deg_track": "25-35",
+                "high_deg_track": "20-25",
+                "extreme_deg_track": "15-20"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "1-2",
+                "out_lap_performance": "Very Good",
+                "graining_risk_cold": "Low"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": 8.5,
+                "grip_consistency": 7.5,
+                "thermal_degradation_resistance": 7,
+                "mechanical_degradation_resistance": 7,
+                "overheating_resistance": 6.5
+            },
+            "recommended_tracks": [
+                "Jeddah",
+                "Monaco",
+                "Australia",
+                "Austin"
+            ],
+            "fuel_effect_kg_per_lap": 0.024,
+            "delta_to_softest_s": "+0.3 to +0.6 per lap"
+        },
+        {
+            "compound_id": "C5",
+            "name": "C5 - Softest",
+            "color_coding": "Red (Soft)",
+            "band_color": "Red",
+            "optimal_temperature_range_c": {
+                "minimum": 85,
+                "optimal_low": 90,
+                "optimal_high": 95,
+                "maximum": 100
+            },
+            "working_range_c": {
+                "front_tire": "85-100",
+                "rear_tire": "90-105"
+            },
+            "expected_life_laps": {
+                "low_deg_track": "30-40",
+                "medium_deg_track": "22-30",
+                "high_deg_track": "15-22",
+                "extreme_deg_track": "12-18"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "1",
+                "out_lap_performance": "Excellent",
+                "graining_risk_cold": "Very Low"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": 10,
+                "grip_consistency": 6,
+                "thermal_degradation_resistance": 5.5,
+                "mechanical_degradation_resistance": 6,
+                "overheating_resistance": 5
+            },
+            "recommended_tracks": [
+                "Monaco",
+                "Singapore",
+                "Hungary",
+                "Australia",
+                "Baku",
+                "Las Vegas"
+            ],
+            "fuel_effect_kg_per_lap": 0.026,
+            "delta_to_softest_s": "Baseline (fastest)"
+        },
+        {
+            "compound_id": "INT",
+            "name": "Intermediate (Green)",
+            "color_coding": "Green",
+            "band_color": "Green",
+            "conditions": "Wet track - standing water",
+            "tread_depth_mm": 4.2,
+            "optimal_temperature_range_c": {
+                "minimum": 85,
+                "optimal_low": 90,
+                "optimal_high": 100,
+                "maximum": 105
+            },
+            "working_range_c": {
+                "front_tire": "85-105",
+                "rear_tire": "90-110"
+            },
+            "expected_life_laps": {
+                "drying_track": "35-45",
+                "damp_track": "30-40",
+                "wet_track": "28-35",
+                "mixed_conditions": "25-30"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "1-2",
+                "out_lap_performance": "Good",
+                "aquaplaning_resistance": "High"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": "8 (wet), 3 (dry)",
+                "water_dispersion_rate_liters_per_second": 30,
+                "overheating_risk_dry_track": "Extreme - tire failure possible"
+            },
+            "recommended_conditions": {
+                "track_wetness": "40-80%",
+                "rainfall_rate": "Light to moderate",
+                "standing_water_depth_mm": "1-4"
+            }
+        },
+        {
+            "compound_id": "WET",
+            "name": "Full Wet (Blue)",
+            "color_coding": "Blue",
+            "band_color": "Blue",
+            "conditions": "Very wet track - heavy rain",
+            "tread_depth_mm": 6.5,
+            "optimal_temperature_range_c": {
+                "minimum": 80,
+                "optimal_low": 85,
+                "optimal_high": 95,
+                "maximum": 100
+            },
+            "working_range_c": {
+                "front_tire": "80-100",
+                "rear_tire": "85-105"
+            },
+            "expected_life_laps": {
+                "extreme_wet": "25-35",
+                "heavy_rain": "22-30",
+                "moderate_rain": "20-28"
+            },
+            "warm_up_characteristics": {
+                "laps_to_optimal": "1",
+                "out_lap_performance": "Excellent",
+                "aquaplaning_resistance": "Maximum"
+            },
+            "performance_characteristics": {
+                "peak_grip_level": "9 (extreme wet), 2 (dry)",
+                "water_dispersion_rate_liters_per_second": 65,
+                "overheating_risk_dry_track": "Critical - immediate failure"
+            },
+            "recommended_conditions": {
+                "track_wetness": "80-100%",
+                "rainfall_rate": "Moderate to heavy",
+                "standing_water_depth_mm": "4-10+"
+            }
+        }
+    ],
+    "allocation_rules": {
+        "sets_per_weekend_grand_prix": {
+            "dry_slicks": 13,
+            "intermediates": 4,
+            "full_wets": 3,
+            "q3_extra_softs": 1
+        },
+        "sets_per_weekend_sprint": {
+            "dry_slicks": 12,
+            "intermediates": 4,
+            "full_wets": 3
+        },
+        "mandatory_race_rule": "Must use at least 2 different dry compounds",
+        "wet_race_exception": "No compound requirement if intermediates or wets used"
+    },
+    "degradation_modifiers": {
+        "fuel_load_effect": "Each 10kg fuel adds ~0.3s per lap and increases deg by ~8%",
+        "track_temp_effect": "+1°C track temp = +2% degradation",
+        "driver_style_variance": "±15% based on driver smoothness",
+        "setup_effect": "High downforce = +10% front tire deg, Low downforce = +10% rear tire deg"
+    }
+}
